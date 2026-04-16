@@ -1,0 +1,65 @@
+# Go build artifacts
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of `go build`, `go install`, or `go test -c`
+*.out
+
+# Go coverage and profiling data
+coverage.out
+*.cov
+*.cover
+*.profile
+
+# Build / output directories
+/bin/
+/build/
+/dist/
+/out/
+
+# Module / dependency artifacts (keep vendor/ if you intentionally vendor deps)
+# vendor/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+*~
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Icon must end with two \r
+Icon
+
+# Thumbnails
+._*
+
+# Files that might appear on external disk or network shares
+.Spotlight-V100
+.Trashes
+
+# JetBrains / GoLand project files
+.idea/
+*.iml
+
+# VS Code (if you ever open the project with it)
+.vscode/
+
+# Local environment and override files
+.env
+.env.*
+*.local
+
+# Miscellaneous
+*.bak
+
